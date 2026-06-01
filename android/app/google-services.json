@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "175323588495",
+    "project_id": "cineflutter-f36bf",
+    "storage_bucket": "cineflutter-f36bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175323588495:android:ba533e4620f5a29e0a4dfa",
+        "android_client_info": {
+          "package_name": "com.mycompany.proyectofinal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175323588495-lcjfd2b3s80auuh6908s6a0vfv8ki0on.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRhVNDJF4nc2LDcSvoFBmZNli4API5zaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175323588495-lcjfd2b3s80auuh6908s6a0vfv8ki0on.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
